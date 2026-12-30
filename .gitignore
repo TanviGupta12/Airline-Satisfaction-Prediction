@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# Dataset files
+train.csv
+test.csv
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Generated model files (optional)
+*.pkl
+*.joblib
+
+# Temporary files
+*.log
+.DS_Store
